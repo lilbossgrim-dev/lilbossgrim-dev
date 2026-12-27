@@ -9,7 +9,7 @@
 <p align="center">
 <img src="https://raw.githubusercontent.com/hungpham3112/hungpham3112/main/assets/github.png" alt="github 3d icon" height="200">
 
-<h1 align="center">Hello, i'm Uriel 👋</h1>
+<h1 align="center">Hello, i'm Beyonder 👋</h1>
 
 <p align="center">
   <b>👨‍💻 Software Engineering Student</b> | <b>🚀 Learning, creating, and striving to be among the best.</b>
@@ -22,7 +22,11 @@
 <ul>
   <li>🎓 Constantly learning and developing in technology and programming.</li>
   <li>💡 Focused on improving every day and pushing past my own limits.</li>
-  <li>💻 Passionate about technology, programming, and creating solutions.</li>
+  <li>💻 Passionate about technology, programming, and creating solutions.
+  </li>⚡ I enjoy rebuilding, reinventing, and rewriting code from scratch, transforming ideas into increasingly advanced solutions.
+  <li>🚀 I don't settle for what already exists; I strive to push every project beyond its limits.
+  </li>The Beyonder — Beyond the Limits.
+  <li>
 </ul>
 
 <hr>
