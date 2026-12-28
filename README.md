@@ -23,10 +23,10 @@
   <li>🎓 Constantly learning and developing in technology and programming.</li>
   <li>💡 Focused on improving every day and pushing past my own limits.</li>
   <li>💻 Passionate about technology, programming, and creating solutions.
-  </li>⚡ I enjoy rebuilding, reinventing, and rewriting code from scratch, transforming ideas into increasingly advanced solutions.
+  <li>⚡ I enjoy rebuilding, reinventing, and rewriting code from scratch, transforming ideas into increasingly advanced solutions.
   <li>🚀 I don't settle for what already exists; I strive to push every project beyond its limits.
-  </li>The Beyonder — Beyond the Limits.
-  <li>
+  <li>The Beyonder — Beyond the Limits.
+  </li>
 </ul>
 
 <hr>
